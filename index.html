@@ -1,0 +1,245 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+  <script>
+    new WOW().init();
+
+    function toggleMenu() {
+      document.getElementById("mobileMenu").classList.toggle("hidden");
+      document.getElementById("mobileMenu").classList.toggle("flex");
+    }
+  </script>
+</head>
+
+
+<body>
+    <div class="flex flex-col items-center">
+
+        <!-- NAV -->
+        <div class="flex justify-between items-center w-full h-16 px-5 sm:px-8 lg:px-[120px]">
+            <div class="flex items-center gap-8">
+                <img src="images/img_logo.png" alt="Logo" class="h-7">
+                <div class="w-full flex justify-start items-center gap-6 text-Label">
+                    <div class="hidden lg:block px-1">About</div>
+                    <div class="hidden lg:block px-1">Products</div>
+                    <div class="hidden lg:block px-1">Pricing</div>
+                    <div class="hidden lg:block px-1">Blog</div>
+                    <div class="hidden lg:block px-1">Jobs</div>
+                    <div class="hidden lg:block px-1">
+                        <div class="lg:flex justify-start items-center gap-1">
+                            <div>More</div>
+                            <img src="images/img_chevron_down.png" alt="" class="size-4">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hidden lg:flex items-center gap-3">
+                <img src="images/img_badge_gg_play.png" alt="GG Play Badge" class="h-10">
+                <img src="images/img_badge_app_store.png" alt="App Store Badge" class="h-10">
+            </div>
+            <img src="images/ico_hamburger.webp" alt="" class="size-6 lg:hidden" onclick="toggleMenu()">
+            <div id="mobileMenu" class="fixed left-0 top-0 w-full h-full bg-[#00000080] z-10 flex justify-end">
+                <div class="bg-white w-[300px] h-full flex flex-col justify-between items-start p-6">
+                    <div class="flex flex-col items-start gap-4 text-Label">
+                        <img src="images/ico_hamburger.webp" alt="" class="size-6" onclick="toggleMenu()">
+                        <div class="">About</div>
+                        <div class="">Products</div>
+                        <div class="">Pricing</div>
+                        <div class="">Blog</div>
+                        <div class="">Jobs</div>
+                        <div class="flex justify-center gap-1">
+                            <div>More</div>
+                            <img src="images/img_chevron_down.png" alt="" class="size-4">
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-center items-center gap-3">
+                                <img src="images/img_badge_gg_play.png" alt="GG Play Badge" class="h-10">
+                                <img src="images/img_badge_app_store.png" alt="App Store Badge" class="h-10">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HERO -->
+         <div class="flex flex-col items-center overflow-hidden w-full gap-8 py-5 sm:py-8 lg:py[120px]">
+            <div class="flex flex-col items-center gap-8 wow animate__animated animate__fadeInUp">
+                <h1 class="max-w-[400px] text-center text-H4 sm:max-w-[900px] sm:text-H2 lg:max-w-[900px] lg:text-H1">
+                    Track your product sales from anywhere, anytime.
+                </h1>
+                <button class="px-8 py-3 rounded-md text-Button text-white bg-primary transition hover:opacity-90">
+                    Started Selling
+                </button>
+            </div>
+            <div class="relative flex justify-center items-end overflow-hidden w-full h-[300px] sm:h-[420px] lg:h-[480px] wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+                <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-3/4 w-[100vw] h-[100vw] sm:w-[calc(100vw-64px)] sm:h-[calc(100vw-64px)] lg:w-[calc(100vw-240px)] lg:h-[calc(100vw-240px)] bg-secondary rounded-full"></div>
+                <img src="images/img_iphone.png" alt="Hero Image" class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/4 h-[360px] sm:h-[400px] lg:h-[560px] object-contain">
+            </div>
+        </div>
+
+        <!-- Content -->
+         <div class="flex flex-col gap-6 px-5 py-5 sm:px-8 sm:py-8 lg:gap-12 lg:px-[120px] lg:py-[120px]">
+            <div class="container grid w-full gap-6 lg:grid-cols-2 lg:gap-8 text-center lg:text-start">
+                <div class="text-H4 lg:text-H3 col-span-2 lg:col-span-1 wow animate__animated animate__slideInLeft">
+                    Enter the world of all fashion trends
+                </div>
+                <div class="self-center text-Body1 col-span-2 lg:col-span-1 wow animate__animated animate__slideInRight">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Venenatis scelerisque at quam congue posuere libero in sit quam. Consequat, scelerisque non tincidunt sit lectus senectus.
+                </div>
+            </div>
+            <img src="images/img_cover.png" alt="" class="w-full h-auto rounded-lg object-cover wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+        </div>
+
+        <!-- Testimonials -->
+        <div class="relative flex flex-col w-full gap-6 px-8 py-8 sm:px-10 sm:py-10 lg:gap-12 lg:px-[120px] lg:py-[120px] bg-primary">
+            <!-- Marks -->
+             <img src="images/img_quote_mark.png" alt="" class="hidden lg:block absolute top-30 right-16 w-[160px] opacity-20">
+
+            <div class="text-H4 lg:text-H3 text-white text-center lg:text-start wow animate__animated animate__fadeInUp">
+                 Our clients speak
+            </div>
+            <!-- Cards -->
+            <div class="grid gap-6 lg:gap-8 lg:grid-cols-2 wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+
+                <!-- Card 1 -->
+                <div class="flex flex-col items-center gap-8 w-full h-full col-span-2 lg:col-span-1">
+                    <div class="relative flex flex-col h-full gap-3 px-6 py-6 sm:max-w-[640px] lg:px-8 lg:py-8 rounded-xl text-center bg-white">
+                        <div class="text-Subtitle2">
+                            Incredible Experience
+                        </div>
+                        <div class="text-Body2">
+                            We had an incredible experience working with Landify and were impressed they made such a big difference in only three weeks. Our team is so grateful for the wonderful improvements they made and their ability to get familiar with the concept so quickly. It acted as a catalyst to take our design to the next level and get more eyes on our product.
+                        </div>
+                        <div class="
+                            absolute -bottom-3 left-1/2 -translate-x-1/2 w-6 h-6 bg-white rotate-45">
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <img src="images/img_client.png" alt="" class="w-14 h-14 rounded-full object-cover">
+                        <div class="flex flex-col">
+                            <div class="text-Subtitle1 text-white">Jane Cooper</div>
+                            <div class="text-Body2 text-white">CEO, ABC Corporation</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="flex flex-col items-center gap-8 w-full col-span-2 lg:col-span-1">
+                    <div class="relative flex flex-col h-full gap-3 px-6 py-6 sm:max-w-[600px] lg:px-8 lg:py-8 rounded-xl text-center bg-white">
+                        <div class="text-Subtitle2">
+                            Dependable, Responsive, Professional Partner
+                        </div>
+                        <div class="text-Body2">
+                            Fermin Apps has collaborated with Landify team for several projects such as Photo Sharing Apps and Custom Social Networking Apps. The experience has been pleasant, professional and exceeding our expectations. The team is always thinking beyond the current tasks & helps us formulate a vision and possibilities for future.
+                        </div>
+                        <div class="
+                            absolute -bottom-3 left-1/2 -translate-x-1/2 w-6 h-6 bg-white rotate-45">
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <img src="images/img_client.png" alt="" class="w-14 h-14 rounded-full object-cover">
+                        <div class="flex flex-col">
+                            <div class="text-Subtitle1 text-white">John Doe</div>
+                            <div class="text-Body2 text-white">CEO, ABC Corporation</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                <!-- Dots pagination -->
+            <div class="flex justify-center items-center gap-2">
+                <div class="w-2 h-2 rounded-full bg-white"></div>
+                <div class="w-2 h-2 rounded-full border-[2px] border-white/40"></div>
+                <div class="w-2 h-2 rounded-full border-[2px] border-white/40"></div>
+            </div>
+        </div>
+
+        <!-- Projects -->
+        <div class="flex flex-col w-full gap-8 px-8 py-8 sm:px-10 sm:py-10 lg:gap-12 lg:px-[120px] lg:py-[120px] bg-white">
+            <div class="text-H4 lg:text-H3 text-black text-center lg:text-start wow animate__animated animate__fadeInUp">
+                 Some of my recent work
+            </div>
+
+            <!-- Works -->
+            <div class="grid gap-6 lg:gap-10 sm:grid-cols-2">
+                <div class="flex flex-col gap-4 col-span-2 sm:col-span-1 wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+                    <img src="images/img_project_1.png" alt="" class="w-full h-auto rounded-lg object-cover">
+                    <div class="flex flex-col gap-1">
+                        <div class="text-H5">Project Title</div>
+                        <div class="text-Body1">iOS, IoT</div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-4 col-span-2 sm:col-span-1 wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+                    <img src="images/img_project_2.png" alt="" class="w-full h-auto rounded-lg object-cover">
+                    <div class="flex flex-col gap-1">
+                        <div class="text-H5">Project Title</div>
+                        <div class="text-Body1">Android, IoT</div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-4 col-span-2 sm:col-span-1 wow animate__animated animate__fadeInUp" data-wow-delay="0.4s">
+                    <img src="images/img_project_3_4.png" alt="" class="w-full h-auto rounded-lg object-cover">
+                    <div class="flex flex-col gap-1">
+                        <div class="text-H5">Project Title</div>
+                        <div class="text-Body1">Web app</div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-4 col-span-2 sm:col-span-1 wow animate__animated animate__fadeInUp" data-wow-delay="0.4s">
+                    <img src="images/img_project_3_4.png" alt="" class="w-full h-auto rounded-lg object-cover">
+                    <div class="flex flex-col gap-1">
+                        <div class="text-H5">Project Title</div>
+                        <div class="text-Body1">Web app</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+         <!-- Footers -->
+        <div class="w-full bg-black flex justify-center px-5 py-6 sm:px-6 sm:py-16 lg:px-8">
+            <div class="container grid grid-cols-4 text-white gap-6 sm:gap-8">
+                <div class="flex flex-col gap-3 col-span-4 sm:col-span-2 lg:col-span-1">
+                    <div class="text-Subtitle2 mb-3">Company</div>
+                    <div class="text-Body2">About us</div>
+                    <div class="text-Body2">Blog</div>
+                    <div class="text-Body2">Careers</div>
+                    <div class="text-Body2">Contact Us</div>
+                </div>
+                <div class="flex flex-col gap-3 col-span-4 sm:col-span-2 lg:col-span-1">
+                    <div class="text-Subtitle2 mb-3">Support</div>
+                    <div class="text-Body2">Help Center</div>
+                    <div class="text-Body2">Safe Center</div>
+                    <div class="text-Body2">Community Guidelines</div>
+                </div>
+                <div class="flex flex-col gap-3 col-span-4 sm:col-span-2 lg:col-span-1">
+                    <div class="text-Subtitle2 mb-3">Legal</div>
+                    <div class="text-Body2">Cookies Policy</div>
+                    <div class="text-Body2">Privacy Policy</div>
+                    <div class="text-Body2">Terms of Service</div>
+                    <div class="text-Body2">Law Enforcement</div>
+                </div>
+                <div class="flex flex-col gap-3 col-span-4 sm:col-span-2 lg:col-span-1">
+                    <div class="text-Subtitle2 mb-3">Install App</div>
+                    <img src="images/img_badge_gg_play.png" alt="GG Play Badge" class="h-10 w-fit">
+                    <img src="images/img_badge_app_store.png" alt="App Store Badge" class="h-10 w-fit">
+                </div>
+                <div class="col-span-4 flex justify-center mt-4 relative">
+                    <div class="h-[0.5px] absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 bg-white opacity-10 w-full"></div>
+                </div>
+                <div class="col-span-4 flex flex-col items-center mt-4 lg:flex-row lg:justify-between lg:items-center">
+                    <div class="text-Body2 text-white text-center mb-6 lg:text-start">© 2020 Landify UI Kit. All rights reserved.</div>
+                    <div class="flex items gap-6">
+                        <img src="images/img_footer_ins.png" alt="" class="size-8">
+                        <img src="images/img_footer_vec.png" alt="" class="size-8">
+                        <img src="images/img_footer_twitter.png" alt="" class="size-8">
+                        <img src="images/img_footer_youtube.png" alt="" class="size-8">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</body>
